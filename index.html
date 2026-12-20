@@ -1,101 +1,83 @@
 <!DOCTYPE html>
 <html lang="ru">
 <head>
-    <!-- Твой старый head (meta, title, style) оставляем без изменений -->
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>MatematikaAI — ИИ-помощник по математике</title>
-    <style>
-        /* Твои стили .card, .btn и т.д. оставляем здесь */
-        * { margin: 0; padding: 0; box-sizing: border-box; }
-        body { font-family: 'Segoe UI', Arial, sans-serif; min-height: 100vh; display: flex; align-items: center; justify-content: center; background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%); color: #fff; padding: 20px; }
-        .card { background: rgba(255, 255, 255, 0.08); border: 1px solid rgba(255, 255, 255, 0.15); border-radius: 24px; padding: 48px 40px; text-align: center; max-width: 480px; width: 100%; backdrop-filter: blur(10px); box-shadow: 0 20px 60px rgba(0, 0, 0, 0.4); }
-        .icon { width: 96px; height: 96px; border-radius: 24px; background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%); margin: 0 auto 24px; display: flex; align-items: center; justify-content: center; font-size: 48px; }
-        h1 { font-size: 26px; margin-bottom: 12px; }
-        .desc { color: rgba(255, 255, 255, 0.7); font-size: 15px; line-height: 1.6; margin-bottom: 28px; }
-        
-        /* Новые стили для формы */
-        .input-group { margin: 20px 0; text-align: left; }
-        textarea { width: 100%; padding: 12px; border-radius: 12px; border: 1px solid rgba(255,255,255,0.3); background: rgba(0,0,0,0.3); color: white; resize: none; min-height: 80px; box-shadow: inset 0 2px 5px rgba(0,0,0,0.5); }
-        textarea:focus { outline: none; border-color: #4facfe; }
-        
-        .result { margin-top: 20px; padding: 15px; background: rgba(0, 255, 0, 0.1); border-radius: 12px; text-align: left; display: none; }
-        .error { background: rgba(255, 0, 0, 0.1); }
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MatematikaAI — скачать приложение для Android бесплатно</title>
+<meta name="description" content="Скачайте MatematikaAI для Android бесплатно: ИИ-помощник по математике, проверка решений и объяснение задач шаг за шагом. Прямая ссылка на скачивание APK.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://blosakmihail037-lab.github.io/MatematikaAI-Setup/">
 
-        .features { text-align: left; margin: 0 auto 28px; max-width: 340px; }
-        .features li { color: rgba(255,255,255,.75); font-size: 14px; line-height: 1.8; list-style: none; padding-left: 4px; }
-        .btn { display: inline-block; background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%); color: #0f1b2d; font-size: 18px; font-weight: 700; padding: 18px 44px; border-radius: 50px; text-decoration: none; transition: transform .2s, box-shadow .2s; box-shadow: 0 8px 24px rgba(79, 172, 254, 0.4); }
-        .btn:hover { transform: translateY(-3px); box-shadow: 0 12px 32px rgba(79, 172, 254, 0.6); }
-        .hint { margin-top: 24px; font-size: 13px; color: rgba(255, 255, 255, 0.5); }
-        .version { display: inline-block; margin-top: 8px; font-size: 12px; color: rgba(255,255,255,.45); }
-    </style>
+<!-- Как страница выглядит в мессенджерах и соцсетях -->
+<meta property="og:title" content="MatematikaAI — ИИ-помощник по математике">
+<meta property="og:description" content="Скачайте приложение для Android бесплатно. Проверка решений с ИИ и пошаговые объяснения.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://blosakmihail037-lab.github.io/MatematikaAI-Setup/">
+
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+    color: #fff;
+    padding: 20px;
+  }
+  .card {
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 24px;
+    padding: 48px 40px;
+    text-align: center;
+    max-width: 480px;
+    width: 100%;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.4);
+  }
+  .icon {
+    width: 96px; height: 96px;
+    border-radius: 24px;
+    background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+    margin: 0 auto 24px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 48px;
+  }
+  h1 { font-size: 26px; margin-bottom: 12px; }
+  .desc { color: rgba(255, 255, 255, 0.7); font-size: 15px; line-height: 1.6; margin-bottom: 28px; }
+  .features { text-align: left; margin: 0 auto 28px; max-width: 340px; }
+  .features li { color: rgba(255,255,255,.75); font-size: 14px; line-height: 1.8; list-style: none; padding-left: 4px; }
+  .btn {
+    display: inline-block;
+    background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+    color: #0f1b2d;
+    font-size: 18px; font-weight: 700;
+    padding: 18px 44px;
+    border-radius: 50px;
+    text-decoration: none;
+    transition: transform .2s, box-shadow .2s;
+    box-shadow: 0 8px 24px rgba(79, 172, 254, 0.4);
+  }
+  .btn:hover { transform: translateY(-3px); box-shadow: 0 12px 32px rgba(79, 172, 254, 0.6); }
+  .hint { margin-top: 24px; font-size: 13px; color: rgba(255, 255, 255, 0.5); }
+  .version { display: inline-block; margin-top: 8px; font-size: 12px; color: rgba(255,255,255,.45); }
+</style>
 </head>
 <body>
   <div class="card">
-    <div class="icon">🤖</div>
-    <h1>MatematikaAI</h1>
-    <p class="desc">Решаю и проверяю задачи по математике. Попробуй прямо сейчас!</p>
-
-    <!-- БЛОК ДЛЯ ПРОВЕРКИ РЕШЕНИЙ -->
-    <div class="input-group">
-        <label style="display:block; margin-bottom:8px; color:#aaa;">Условие задачи:</label>
-        <textarea id="taskInput" placeholder="Например: Найдите корни уравнения x^2 - 5x + 6 = 0"></textarea>
-    </div>
-    <div class="input-group">
-        <label style="display:block; margin-bottom:8px; color:#aaa;">Твое решение (опиши кратко шаги):</label>
-        <textarea id="solutionInput" placeholder="Например: D = 25 - 24 = 1. x1 = (5+1)/2 = 3..."></textarea>
-    </div>
-
-    <button class="btn" onclick="checkMath()">🔍 Проверить решение</button>
-
-    <div id="resultBox" class="result"></div>
-    <!-- КОНЕЦ БЛОКА -->
-
-    <p class="hint">Это веб-версия. Для установки на телефон добавь сайт на главный экран.</p>
-    <p class="version">Версия Web 1.0</p>
+    <div class="icon">📲</div>
+    <h1>MatematikaAI — ИИ-помощник по математике</h1>
+    <p class="desc">Скачайте приложение бесплатно. Файл загрузится с нашего сервера (Google Drive) в папку «Загрузки» на вашем устройстве.</p>
+    <ul class="features">
+      <li>✅ Проверка решений с ИИ</li>
+      <li>✅ Пошаговое объяснение задач</li>
+      <li>✅ Простая установка за минуту</li>
+    </ul>
+    <a class="btn" href="https://drive.google.com/uc?export=download&id=17KNcpydcEmUjVIEluLz704lrOffrLm42" download>⬇ Скачать бесплатно</a>
+    <p class="version">Версия 1.0 &middot; Android</p>
+    <p class="hint">После установки Android может спросить разрешение<br>на установку из неизвестных источников — разрешите.</p>
   </div>
-
-  <script>
-    async function checkMath() {
-        const task = document.getElementById('taskInput').value;
-        const solution = document.getElementById('solutionInput').value;
-        const resultBox = document.getElementById('resultBox');
-        
-        if (!task) { alert('Введите условие задачи!'); return; }
-
-        resultBox.textContent = 'Думаю над ответом...';
-        resultBox.style.display = 'block';
-        resultBox.className = 'result';
-
-        // ЗДЕСЬ БУДЕТ ЗАПРОС К НЕЙРОСЕТИ
-        // Сейчас я эмулирую ответ, чтобы ты видел, как это работает
-        setTimeout(() => {
-            const mockAnswer = `
-                <strong>Вердикт:</strong> Похоже на правильное решение! 🎉<br><br>
-                <strong>Комментарий:</strong> Ты верно нашел дискриминант и корни. Шаги логичны.<br>
-                <em>Совет: всегда пиши единицы измерения в ответе, если они есть.</em>
-            `;
-            resultBox.innerHTML = mockAnswer;
-        }, 1500);
-
-        /* 
-        РАСКОММЕНТИРУЙ ЭТОТ КОД, КОГДА ПОДКЛЮЧИШЬ РЕАЛЬНЫЙ API (OpenAI, YandexGPT и т.д.)
-        
-        const response = await fetch('ТВОЙ_URL_API', {
-            method: 'POST',
-            headers: { 'Content-Type': 'application/json' },
-            body: JSON.stringify({
-                model: 'gpt-3.5-turbo',
-                messages: [
-                    { role: "system", content: "Ты строгий учитель математики. Проверяй только логику шагов." },
-                    { role: "user", content: `Задача: ${task}. Решение ученика: ${solution}. Проверь и верни краткий вердикт.` }
-                ]
-            })
-        });
-        const data = await response.json();
-        resultBox.innerHTML = data.choices.message.content;
-        */
-    }
-  </script>
 </body>
 </html>
